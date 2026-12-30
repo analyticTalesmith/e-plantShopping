@@ -1,1 +1,3 @@
-# coding-project-template
+# e-plantShopping
+
+IBM Course Project.
